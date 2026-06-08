@@ -1,0 +1,46 @@
+# Model weights & activations
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.npy
+*.npz
+
+# Archives & media
+*.tar.gz
+*.tgz
+*.zip
+*.mp4
+*.wav
+
+# Heavy generated data (re-downloadable / regenerable)
+data/
+results/
+outputs/
+activations/
+circuit_v2/
+domain_experiment/
+math_decomposition/
+scaled_intervention/
+circuit_trace/
+sae_explorer_saves/
+confabulation_results/
+four_conditions/
+v2/
+v3/
+*_results/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-ct/
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
